@@ -1,5 +1,5 @@
 # Header structure
-| Field             | Description                     | Length in characters  | Possible range of values |
+| Field             | Description                     | Length in characters  | Range of values          |
 |-------------------|---------------------------------|-----------------------|--------------------------|
 | Message type      | Type of message                 | 2                     | From 0 to 99             |
 | Body length       | Length of body in bytes         | 8                     | From 0 to 99999999       |
