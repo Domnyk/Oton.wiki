@@ -15,15 +15,17 @@
 ### Therefore header length is **34 bytes**
 
 # Messages
-| Type            | Sender | Description                                         | In body      |
-|---------------- |--------|-----------------------------------------------------|--------------|
-| GET MOVIE LIST  | Client | Asks server to present list of available movies     | EMPTY        |
-| GIVE MOVIE LIST | Server | Gives movie list to client                          | Movie list   |
-| GET MOVIE       | Client | Asks server to send movie data                      | Movie name   |
-| GIVE FRAME      | Server | Gives frame to client                               | Frame        |
-| GET FRAME       | Client | Asks server for particular frame                    | Frame number |
-| MOVIE FINISHED  | Client | Informs server that client has displayed last frame | EMPTY        |
-| DISCONNECT      | Client | Informs server that client will disconnect          | EMPTY        |
+Each message type is encoded using number. This number is provided below, in parenthesis
+
+| Type               | Sender | Description                                         | In body      |
+|--------------------|--------|-----------------------------------------------------|--------------|
+| GET MOVIE LIST(0)  | Client | Asks server to present list of available movies     | EMPTY        |
+| GIVE MOVIE LIST(1) | Server | Gives movie list to client                          | Movie list   |
+| GET MOVIE(2)       | Client | Asks server to send movie data                      | Movie name   |
+| GIVE FRAME(3)      | Server | Gives frame to client                               | Frame        |
+| GET FRAME(4)       | Client | Asks server for particular frame                    | Frame number |
+| MOVIE FINISHED(5)  | Client | Informs server that client has displayed last frame | EMPTY        |
+| DISCONNECT(6)      | Client | Informs server that client will disconnect          | EMPTY        |
 
 ## Additional information for `GIVE MOVIE LIST` body
 Movies are separated by delimeter `\n`.
