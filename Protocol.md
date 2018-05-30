@@ -29,3 +29,14 @@ Each message type is encoded using number. This number is provided below, in par
 
 ## Additional information for `GIVE MOVIE LIST` body
 Movies are separated by delimeter `\n`.
+
+# Typical conversation
+
+1. Client connects
+2. Clients sends `GET MOVIE LIST`
+3. Server sends `GIVE MOVIE LIST`
+4. Client sends `GET MOVIE`
+5. Server sends `GIVE FRAME`
+6. Client sends `GET FRAME`
+7. When movie finishes, client sends `MOVIE FINISHED`
+8. When client disconnects it sends `DISCONNECT`
