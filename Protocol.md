@@ -1,0 +1,29 @@
+# Header structure
+| Field             | Description                     | Length in characters  | Possible range of values |
+|-------------------|---------------------------------|-----------------------|--------------------------|
+| Message type      | Type of message                 | 2                     | From 0 to 99             |
+| Body length       | Length of body in bytes         | 8                     | From 0 to 99999999       |
+| Number of columns | Number of columns in one frame  | 4                     | From 0 to 9999           |
+| Number of rows    | Number of rows in one frame     | 4                     | From 0 to 9999           |
+| Number of frames  | Number of frames in whole movie | 8                     | From 0 to 99999999       |
+| Frame number      | Number of transmitted frame     | 8                     | From 0 to 99999999       |
+
+## Additional information for **Frame number** field:
+- When send from server to client this field contains number of sent frame
+- When send from client to server this field contains number of desired frame
+
+### Therefore header length is **34 bytes**
+
+# Messages
+| Type            | Sender | Description                                         | In body      |
+|---------------- |--------|-----------------------------------------------------|--------------|
+| GET MOVIE LIST  | Client | Asks server to present list of available movies     | EMPTY        |
+| GIVE MOVIE LIST | Server | Gives movie list to client                          | Movie list   |
+| GET MOVIE       | Client | Asks server to send movie data                      | Movie name   |
+| GIVE FRAME      | Server | Gives frame to client                               | Frame        |
+| GET FRAME       | Client | Asks server for particular frame                    | Frame number |
+| MOVIE FINISHED  | Client | Informs server that client has displayed last frame | EMPTY        |
+| DISCONNECT      | Client | Informs server that client will disconnect          | EMPTY        |
+
+## Additional information for *GIVE MOVIE LIST*'s body
+Movies are separated by delimeter `\n`.
