@@ -8,7 +8,7 @@
 | Number of frames  | Number of frames in whole movie | 8                     | From 0 to 99999999       |
 | Frame number      | Number of transmitted frame     | 8                     | From 0 to 99999999       |
 
-## Additional information for **Frame number** field:
+## Additional information for `Frame number` field:
 - When send from server to client this field contains number of sent frame
 - When send from client to server this field contains number of desired frame
 
@@ -25,5 +25,5 @@
 | MOVIE FINISHED  | Client | Informs server that client has displayed last frame | EMPTY        |
 | DISCONNECT      | Client | Informs server that client will disconnect          | EMPTY        |
 
-## Additional information for *GIVE MOVIE LIST*'s body
+## Additional information for `GIVE MOVIE LIST` body
 Movies are separated by delimeter `\n`.
