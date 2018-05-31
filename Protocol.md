@@ -23,7 +23,7 @@ Each message type is encoded using number. This number is provided below, in par
 | GIVE MOVIE LIST(1) | Server | Gives movie list to client                          | Movie list   |
 | GET MOVIE(2)       | Client | Asks server to send movie data                      | Movie name   |
 | GIVE FRAME(3)      | Server | Gives frame to client                               | Frame        |
-| GET FRAME(4)       | Client | Asks server for particular frame                    | Frame number |
+| GET FRAME(4)       | Client | Asks server for particular frame                    | EMPTY        |
 | MOVIE FINISHED(5)  | Client | Informs server that client has displayed last frame | EMPTY        |
 | DISCONNECT(6)      | Client | Informs server that client will disconnect          | EMPTY        |
 
