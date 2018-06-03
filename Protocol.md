@@ -29,7 +29,7 @@ Each message type is encoded using number. This number is provided below, in par
 | SPEED CONTROL INIT(7)| Server | Informs client that it should send timestamp        | EMPTY        |
 | SPEED CONTROL FIN(8) | Client | Gives server client's timestamp                     | Timestamp    |
 ## Additional information for speed control mechanism
-Normally when body is not empty the side which receives data must send confirmation which contains only message type. However, in case of speed control no confirmation is send as timestamp has constant width.
+Normally when body is not empty the side which receives data must send confirmation which contains only message type. This confirmation indicates that side has processed header and knows how many bytes to receive. However, in case of speed control no confirmation is send as timestamp has constant width. This width is equal to 20 characters padded with zeros if needed
 
 ## Additional information for `GIVE MOVIE LIST` body
 Movies are separated by delimeter `\n`.
