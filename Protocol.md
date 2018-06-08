@@ -13,7 +13,7 @@
 - When send from server to client this field contains number of sent frame
 - When send from client to server this field contains number of desired frame
 
-### Therefore header length is **34 bytes**
+### Therefore header length is **35 bytes**
 
 # Messages
 Each message type is encoded using number. This number is provided below, in parenthesis
