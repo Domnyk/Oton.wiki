@@ -7,6 +7,7 @@
 | Number of rows    | Number of rows in one frame     | 4                     | From 0 to 9999           |
 | Number of frames  | Number of frames in whole movie | 8                     | From 0 to 99999999       |
 | Frame number      | Number of transmitted frame     | 8                     | From 0 to 99999999       |
+| Is key frame      | Is this frame a key frame       | 1                     | 0 or 1                   |
 
 ## Additional information for `Frame number` field:
 - When send from server to client this field contains number of sent frame
