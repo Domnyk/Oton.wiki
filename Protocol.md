@@ -29,6 +29,7 @@ Each message type is encoded using number. This number is provided below, in par
 | DISCONNECT(6)        | Client | Informs server that client will disconnect          | EMPTY        |
 | SPEED CONTROL INIT(7)| Client | Sends server timestamp                              | Timestamp    |
 | SPEED CONTROL FIN(8) | Server | Informs client that his speed has been just updated | Empty        |
+| GIVE SAMPlE (9)      | Server | Sends sample of audio                               | Sample       |
 ## Additional information for speed control mechanism
 Normally when body is not empty the side which receives data must send confirmation which contains only message type. This confirmation indicates that the side has processed header and knows how many bytes to receive. However, in case of speed control no confirmation is send as timestamp has constant width. This width is equal to 20 characters padded with zeros if needed.
 
