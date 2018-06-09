@@ -1,3 +1,3 @@
 # List of shame
 * Disconnect client when it request frame which does not exist
-* Get rid of Frame::data() methods
+* "Add new movie" -> click Cancel -> status is set to: "Movie already on list"
