@@ -5,7 +5,7 @@
 | Body length       | Length of body in bytes         | 8                     | From 0 to 99999999       |
 | Number of columns | Number of columns in one frame  | 4                     | From 0 to 9999           |
 | Number of rows    | Number of rows in one frame     | 4                     | From 0 to 9999           |
-| Number of frames or samples  | Number of frames or samples in whole movie | 8                     | From 0 to 99999999 |
+| Number of frames  | Number of frames                |  8                    | From 0 to 99999999       |
 | Frame number      | Number of transmitted frame     | 8                     | From 0 to 99999999       |
 | Is key frame      | Is this frame a key frame       | 1                     | 0 or 1                   |
 
